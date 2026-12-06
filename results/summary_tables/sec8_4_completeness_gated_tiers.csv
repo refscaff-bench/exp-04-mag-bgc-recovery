@@ -1,0 +1,4 @@
+Completeness_Tier,N_orgs,Median_Target_GF_pct,Median_Target_auNGA_norm,Median_MultiCSAR_auNGA_norm,Sum_Target_F_single,Sum_Medusa_F_single,Sum_MultiCSAR_F_single,Sum_Ragout_F_single,Sum_GSA_F_single,Medusa_Tier_CCF_pct,MultiCSAR_Tier_CCF_pct,Ragout_Tier_CCF_pct
+Tier 1: High Completeness (GF >= 80%),3,87.11,0.00387,0.04716,21,32,32,28,55,32.35,32.35,20.59
+Tier 2: Moderate Completeness (50% <= GF < 80%),6,64.98,0.00296,0.02372,6,6,6,5,33,0.0,0.0,-3.7
+Tier 3: Low Completeness (GF < 50%),8,39.16,0.00036,0.00439,0,1,0,0,23,4.35,0.0,0.0

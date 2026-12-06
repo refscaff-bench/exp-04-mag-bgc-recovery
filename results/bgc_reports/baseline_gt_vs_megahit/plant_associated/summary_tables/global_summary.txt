@@ -1,0 +1,12 @@
+--------------------------------------------------------------------------------
+GLOBAL BGC BENCHMARK SUMMARY (CAMI2 PLANT_ASSOCIATED - 13 MATCHED PAIRS)
+--------------------------------------------------------------------------------
+Total Organism Pairs Evaluated        : 13
+Total Ground Truth BGCs Detected     : 275
+Average BGCs Per Reference Genome     : 21.15
+Median BGCs Per Reference Genome      : 21.00
+Maximum BGCs in a Single Reference    : 40 (1214242.PRJNA171216)
+Candidate Organisms with Severe Loss : 7 (Missed Ref. BGCs >= 5)
+Total Missed BGCs Across Candidates   : 95 (out of 174 Ref. BGCs)
+Median Normalized auNGA (MAG / Ref)  : 0.003160
+--------------------------------------------------------------------------------

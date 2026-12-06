@@ -1,0 +1,5 @@
+Stage,Rule,Remaining,Excluded,Share_of_Cohort_Pct
+1. Total Evaluated Hard Mode Trios,All matched Marine + Plant-Associated trios,310,0,100.0
+2. Non-Inverted Contiguity Gate,norm_auNGA_mag <= norm_auNGA_gsa,292,18,94.19
+3. BGC Priority Score Gate,improvement_priority_score >= 7.5,141,151,45.48
+4. Actionable MAG Substrate Gate,genome_fraction_mag >= 30.0%,108,33,34.84

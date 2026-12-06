@@ -1,0 +1,12 @@
+--------------------------------------------------------------------------------
+GLOBAL BGC BENCHMARK SUMMARY (CAMI2 MARINE - 297 MATCHED PAIRS)
+--------------------------------------------------------------------------------
+Total Organism Pairs Evaluated        : 297
+Total Ground Truth BGCs Detected     : 1,585
+Average BGCs Per Reference Genome     : 5.34
+Median BGCs Per Reference Genome      : 4.00
+Maximum BGCs in a Single Reference    : 45 (Moorea producens JHB)
+Candidate Organisms with Severe Loss : 18 (Missed Ref. BGCs >= 10)
+Total Missed BGCs Across Candidates   : 270 (out of 291 Ref. BGCs)
+Median Normalized auNGA (MAG / Ref)  : 0.000278
+--------------------------------------------------------------------------------

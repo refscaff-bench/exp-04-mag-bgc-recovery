@@ -1,0 +1,12 @@
+Dimension,Category,Organisms,Share_Pct,GT_Ref_BGCs,Sum_Delta_Missed,Sum_Delta_Full_1C,Median_MAG_GF_Pct,Median_MAG_Contigs
+Ecosystem,marine,101,93.52,777,421,513,73.92,1030
+Ecosystem,plant_associated,7,6.48,148,20,88,94.32,663
+Benchmark Slice,Core_High_Signal,46,42.59,583,311,353,73.67,1349
+Benchmark Slice,Extended_Tier,62,57.41,342,130,248,76.91,782
+Scaffolding Regime,Dual_Regime_A_and_B,17,15.74,249,152,179,75.7,1549
+Scaffolding Regime,Regime_A_Rescue,15,13.89,149,123,26,38.3,1182
+Scaffolding Regime,Regime_B_Defragmentation,43,39.81,396,82,303,90.69,688
+Scaffolding Regime,Combined_Moderate,33,30.56,131,84,93,64.14,919
+MAG Substrate Completeness,Moderate_Completeness (50-75%),24,22.22,178,129,107,62.81,1297
+MAG Substrate Completeness,High_Completeness (>=75%),55,50.93,541,148,436,91.31,1009
+MAG Substrate Completeness,Partial_Completeness (30-50%),29,26.85,206,164,58,38.07,949

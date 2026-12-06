@@ -1,0 +1,5 @@
+organism,ecosystem,Ref_Length_Mb,Target_Contigs,Target_auNGA_norm,MultiCSAR_auNGA_norm,Target_GF_pct,MultiCSAR_GF_pct,Ragout_GF_pct,Medusa_Misasm,MultiCSAR_Misasm,Ragout_Misasm,Guide_Refs_N,Guide_ANI_Mean_pct,AS_Ref_F_single,AS_Target_F_single,AS_Medusa_F_single,AS_MultiCSAR_F_single,AS_Ragout_F_single,AS_GSA_F_single,Completeness_Tier
+448385.PRJNA28111,plant_associated,13.03,343,0.00636,0.04716,99.04,98.99,96.8,86,71,60,16,96.29,39,21,30,30,27,39,Tier 1: High Completeness (GF >= 80%)
+720555.PRJNA46075,plant_associated,4.17,1263,0.00019,0.01406,46.22,45.67,0.13,381,45,0,16,98.78,13,0,0,0,0,0,Tier 3: Low Completeness (GF < 50%)
+Shewanella_baltica_OS223_genomic,marine,5.36,451,0.00387,0.02433,86.92,86.65,76.84,207,85,24,16,96.98,8,0,1,1,0,8,Tier 1: High Completeness (GF >= 80%)
+Vibrio_coralliilyticus_OCN014_genomic,marine,5.73,121,0.04079,0.0895,77.22,77.15,55.95,59,31,17,16,97.25,12,6,6,6,5,12,Tier 2: Moderate Completeness (50% <= GF < 80%)

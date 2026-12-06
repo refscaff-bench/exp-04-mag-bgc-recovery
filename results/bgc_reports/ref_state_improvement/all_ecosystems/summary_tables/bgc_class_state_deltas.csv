@@ -1,0 +1,7 @@
+bgc_class,gt_ref_bgcs,gsa_full_single,mag_full_single,diff_full_single,gsa_full_multi,mag_full_multi,diff_full_multi,gsa_partial,mag_partial,diff_partial,gsa_missed,mag_missed,diff_missed_rescuable
+terpene,555,252,34,218,0,0,0,215,162,53,88,359,271
+RiPP,436,231,38,193,0,0,0,140,129,11,65,269,204
+other,329,163,35,128,0,0,0,92,87,5,74,207,133
+PKS,201,83,9,74,0,0,0,56,57,-1,62,135,73
+NRPS,172,69,8,61,0,0,0,57,47,10,46,117,71
+hybrid,167,74,13,61,0,0,0,62,40,22,31,114,83

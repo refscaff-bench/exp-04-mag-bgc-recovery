@@ -1,0 +1,16 @@
+mining_tool,Assembly,F_single,F_multi,Partial,Missed,Recovered_Total,Raw_BGCs
+antiSMASH,Reference,151.0,0.0,0.0,0.0,151.0,151.0
+antiSMASH,Target,27.0,0.0,53.0,71.0,80.0,156.0
+antiSMASH,Medusa,39.0,0.0,39.0,73.0,78.0,116.0
+antiSMASH,Multi-CSAR,38.0,0.0,38.0,75.0,76.0,112.0
+antiSMASH,Ragout,33.0,0.0,28.0,90.0,61.0,73.0
+GECCO,Reference,74.0,0.0,0.0,0.0,74.0,74.0
+GECCO,Target,16.0,0.0,16.0,42.0,32.0,48.0
+GECCO,Medusa,29.0,0.0,18.0,27.0,47.0,69.0
+GECCO,Multi-CSAR,29.0,0.0,19.0,26.0,48.0,70.0
+GECCO,Ragout,22.0,0.0,12.0,40.0,34.0,39.0
+DeepBGC,Reference,465.0,0.0,0.0,0.0,465.0,465.0
+DeepBGC,Target,126.0,0.0,164.0,175.0,290.0,4466.0
+DeepBGC,Medusa,109.0,0.0,114.0,242.0,223.0,569.0
+DeepBGC,Multi-CSAR,102.0,0.0,123.0,240.0,225.0,453.0
+DeepBGC,Ragout,89.0,0.0,68.0,216.0,157.0,261.0
