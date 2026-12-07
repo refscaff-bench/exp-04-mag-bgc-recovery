@@ -245,7 +245,7 @@ fig.subplots_adjust(wspace=0.28)
 # Panel A: Trajectory for organisms with GSA > Target headroom
 hr_df = overview[overview["organism"].isin(headroom_orgs)].sort_values("AS_Ref_F_single", ascending=True)
 y_hr = np.arange(len(hr_df))
-axes[0].hlines(y_hr, hr_df["AS_Target_F_single"], hr_df["AS_GSA_F_single"], color="#cbd5e1", linewidth=3.5, zorder=1, label="Target → GSA Ceiling Gap")
+axes[0].hlines(y_hr, hr_df["AS_Target_F_single"], hr_df["AS_GSA_F_single"], color="#cbd5e1", linewidth=3.5, zorder=1, label="Target to GSA Ceiling Gap")
 axes[0].scatter(hr_df["AS_Target_F_single"], y_hr, color=PALETTE["Target"], s=65, zorder=3, label="Target (MEGAHIT)")
 axes[0].scatter(hr_df["AS_Medusa_F_single"], y_hr + 0.12, color=PALETTE["Medusa"], marker="^", s=65, zorder=4, label="Medusa")
 axes[0].scatter(hr_df["AS_MultiCSAR_F_single"], y_hr, color=PALETTE["Multi-CSAR"], marker="s", s=65, zorder=5, label="Multi-CSAR")

@@ -88,7 +88,7 @@ def render_schema(output_path: Path) -> None:
     ax.text(
         (rx0 + rx1) / 2.0,
         0.896,
-        "Reference BGC Span (0% → 100%)",
+        "Reference BGC Span (0% to 100%)",
         ha="center",
         va="center",
         fontsize=9.2,
@@ -302,7 +302,7 @@ def render_schema(output_path: Path) -> None:
     ax.text(
         x_p1 + 0.011,
         (ys[2] + ys[1]) / 2.0,
-        "Gap Bridging\n(Multi → 1 Contig)",
+        "Gap Bridging\n(Multi to 1 Contig)",
         ha="left",
         va="center",
         fontsize=7.3,
@@ -320,7 +320,7 @@ def render_schema(output_path: Path) -> None:
     ax.text(
         x_p2 + 0.011,
         0.395,
-        "Regime B:\nDefragmentation\n(Partial → 1 Contig)",
+        "Regime B:\nDefragmentation\n(Partial to 1 Contig)",
         ha="left",
         va="center",
         fontsize=7.3,
@@ -335,7 +335,7 @@ def render_schema(output_path: Path) -> None:
     ax.text(
         x_p3 - 0.011,
         0.215,
-        "Regime A:\nBGC Rescue\n(Missed → Partial)",
+        "Regime A:\nBGC Rescue\n(Missed to Partial)",
         ha="right",
         va="center",
         fontsize=7.3,

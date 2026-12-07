@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark dataset, please cite both the code release and the archived data record."
+title: "RefScaff-Bench Experiment 04: CAMI2 MAG Scaffolding and BGC Recovery"
+version: "1.0.0"
+date-released: "2026-12-07"
+license: "MIT"
+repository-code: "https://github.com/refscaff-bench/exp-04-mag-bgc-recovery"
+url: "https://refscaff-bench.github.io/projects/exp-04/"
+doi: "10.5281/zenodo.24910791"
+authors:
+  - family-names: "Golech"
+    given-names: "Sina Berk"
+    affiliation: "Center for Bioinformatics, Saarland University"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24910791"
+    description: "Archived raw tool outputs and benchmark assemblies for Experiment 04 (v1.0.0)"
+keywords:
+  - bioinformatics
+  - genome-assembly
+  - scaffolding
+  - metagenomics
+  - biosynthetic-gene-clusters
+  - benchmarking
+  - CAMI2

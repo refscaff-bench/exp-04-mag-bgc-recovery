@@ -5,13 +5,14 @@ Benchmarking whether reference-guided genome scaffolding recovers fragmented Bio
 - Interactive Experiment Page: https://refscaff-bench.github.io/projects/exp-04/
 - Documentation Guide: https://refscaff-bench.github.io/docs/experiments/exp_04_mag_bgc_recovery.html
 - Core Pipeline: https://github.com/refscaff-bench/core-framework
-- Raw Tool Outputs Archive (Zenodo): *DOI pending archive upload* (`antismash/`, `deepbgc/`, `gecco/`, `quast*`, `bgc_quast*`, `pyani_scaffolding/`, ~22.6 GB)
+- Raw Tool Outputs and Benchmark Assemblies (Zenodo): [10.5281/zenodo.24910791](https://doi.org/10.5281/zenodo.24910791) (`antismash/`, `deepbgc/`, `gecco/`, `quast*`, `bgc_quast*`, `pyani_scaffolding/`, and staged FASTAs; 6.0 GB across 7 compressed archives)
 
 ## Repository structure
 
 ```text
 exp-04-mag-bgc-recovery/
 ├── README.md
+├── CITATION.cff
 ├── LICENSE
 ├── config/                    # Cohort manifests (108 staged trios and 17-MAG benchmark panel)
 ├── scripts/                   # Data preparation, BGC mining wrappers, scaffolding, and reporting scripts
@@ -38,7 +39,8 @@ Third-party tools are excluded from this repository. To rerun the full evaluatio
 - `QUAST v5.3`, `antiSMASH v8.0.4`, `GECCO`, `DeepBGC`, `pyANI-plus`, `MeDuSa`, `Multi-CSAR`, and `Ragout`.
 - `BGC-QUAST v1.1.0` (expected under `scripts/tools/bgc-quast/` when running `scripts/bgc_analysis/run_bgc_quast*.sh`).
 
-## Tutorials and reports
+## Tutorials, reports, and citation
 
 - Step-by-step workflow walkthroughs: `tutorial/MAG_study_Chapter1.ipynb` through `tutorial/MAG_study_Chapter8.ipynb` (with prebuilt PDFs in `tutorial/pdfs/`).
 - Stage-by-stage report index and metric definitions: `results/bgc_reports/README.md`.
+- Raw assemblies and tool outputs: [10.5281/zenodo.24910791](https://doi.org/10.5281/zenodo.24910791).
