@@ -1,0 +1,149 @@
+file_label	Reference	GSA	Target	Medusa	Multi-CSAR	Ragout
+Genome mining tool	antiSMASH	antiSMASH	antiSMASH	antiSMASH	antiSMASH	antiSMASH
+# BGCs filtered by length	0	0	0	0	0	0
+# BGCs	39	39	54	40	40	37
+# BGCs (NRPS)	3	3	10	3	3	4
+# BGCs (PKS)	7	7	15	8	8	6
+# BGCs (RiPP)	15	15	15	15	15	15
+# BGCs (terpene)	7	7	8	7	7	6
+# BGCs (hybrid)	4	4	3	4	4	3
+# BGCs (other)	3	3	3	3	3	3
+# BGCs (complete)	39	39	18	39	40	37
+# BGCs (incomplete)	0	0	36	1	0	0
+# BGCs (NRPS, complete)	3	3	0	3	3	4
+# BGCs (NRPS, incomplete)	0	0	10	0	0	0
+# BGCs (PKS, complete)	7	7	0	7	8	6
+# BGCs (PKS, incomplete)	0	0	15	1	0	0
+# BGCs (RiPP, complete)	15	15	10	15	15	15
+# BGCs (RiPP, incomplete)	0	0	5	0	0	0
+# BGCs (terpene, complete)	7	7	4	7	7	6
+# BGCs (terpene, incomplete)	0	0	4	0	0	0
+# BGCs (hybrid, complete)	4	4	1	4	4	3
+# BGCs (hybrid, incomplete)	0	0	2	0	0	0
+# BGCs (other, complete)	3	3	3	3	3	3
+Total BGC span in bp	1391366	1391366	1164300	1387220	1412453	1347996
+Total BGC span in bp (NRPS)	151144	151144	201083	151565	151565	198177
+Total BGC span in bp (PKS)	405209	405209	335521	402390	427423	382047
+Total BGC span in bp (RiPP)	288635	288635	262454	288638	288638	288641
+Total BGC span in bp (terpene)	154379	154379	134883	154620	154620	133583
+Total BGC span in bp (hybrid)	316966	316966	155356	314974	315174	270515
+Total BGC span in bp (other)	75033	75033	75003	75033	75033	75033
+Total BGC span in bp (complete)	1391366	1391366	458114	1322521	1412453	1347996
+Total BGC span in bp (incomplete)	0	0	706186	64699	0	0
+Total BGC span in bp (NRPS, complete)	151144	151144	0	151565	151565	198177
+Total BGC span in bp (NRPS, incomplete)	0	0	201083	0	0	0
+Total BGC span in bp (PKS, complete)	405209	405209	0	337691	427423	382047
+Total BGC span in bp (PKS, incomplete)	0	0	335521	64699	0	0
+Total BGC span in bp (RiPP, complete)	288635	288635	166215	288638	288638	288641
+Total BGC span in bp (RiPP, incomplete)	0	0	96239	0	0	0
+Total BGC span in bp (terpene, complete)	154379	154379	85700	154620	154620	133583
+Total BGC span in bp (terpene, incomplete)	0	0	49183	0	0	0
+Total BGC span in bp (hybrid, complete)	316966	316966	131196	314974	315174	270515
+Total BGC span in bp (hybrid, incomplete)	0	0	24160	0	0	0
+Total BGC span in bp (other, complete)	75033	75033	75003	75033	75033	75033
+Mean BGC length in bp	35676.1	35676.1	21561.1	34680.5	35311.3	36432.3
+Mean BGC length in bp (NRPS)	50381.3	50381.3	20108.3	50521.7	50521.7	49544.2
+Mean BGC length in bp (PKS)	57887.0	57887.0	22368.1	50298.8	53427.9	63674.5
+Mean BGC length in bp (RiPP)	19242.3	19242.3	17496.9	19242.5	19242.5	19242.7
+Mean BGC length in bp (terpene)	22054.1	22054.1	16860.4	22088.6	22088.6	22263.8
+Mean BGC length in bp (hybrid)	79241.5	79241.5	51785.3	78743.5	78793.5	90171.7
+Mean BGC length in bp (other)	25011.0	25011.0	25001.0	25011.0	25011.0	25011.0
+Mean BGC length in bp (complete)	35676.1	35676.1	25450.8	33910.8	35311.3	36432.3
+Mean BGC length in bp (incomplete)	0.0	0.0	19616.3	64699.0	0.0	0.0
+Mean BGC length in bp (NRPS, complete)	50381.3	50381.3	0.0	50521.7	50521.7	49544.2
+Mean BGC length in bp (NRPS, incomplete)	0.0	0.0	20108.3	0.0	0.0	0.0
+Mean BGC length in bp (PKS, complete)	57887.0	57887.0	0.0	48241.6	53427.9	63674.5
+Mean BGC length in bp (PKS, incomplete)	0.0	0.0	22368.1	64699.0	0.0	0.0
+Mean BGC length in bp (RiPP, complete)	19242.3	19242.3	16621.5	19242.5	19242.5	19242.7
+Mean BGC length in bp (RiPP, incomplete)	0.0	0.0	19247.8	0.0	0.0	0.0
+Mean BGC length in bp (terpene, complete)	22054.1	22054.1	21425.0	22088.6	22088.6	22263.8
+Mean BGC length in bp (terpene, incomplete)	0.0	0.0	12295.8	0.0	0.0	0.0
+Mean BGC length in bp (hybrid, complete)	79241.5	79241.5	131196.0	78743.5	78793.5	90171.7
+Mean BGC length in bp (hybrid, incomplete)	0.0	0.0	12080.0	0.0	0.0	0.0
+Mean BGC length in bp (other, complete)	25011.0	25011.0	25001.0	25011.0	25011.0	25011.0
+# full ref. BGCs	39	39	21	30	30	27
+# full ref. BGCs (NRPS)	3	3	1	3	3	2
+# full ref. BGCs (PKS)	7	7	0	3	3	2
+# full ref. BGCs (RiPP)	15	15	10	13	13	12
+# full ref. BGCs (terpene)	7	7	5	6	6	6
+# full ref. BGCs (hybrid)	4	4	2	2	2	2
+# full ref. BGCs (other)	3	3	3	3	3	3
+# full ref. BGCs (complete)	39	39	21	30	30	27
+# full ref. BGCs (NRPS, complete)	3	3	1	3	3	2
+# full ref. BGCs (PKS, complete)	7	7	0	3	3	2
+# full ref. BGCs (RiPP, complete)	15	15	10	13	13	12
+# full ref. BGCs (terpene, complete)	7	7	5	6	6	6
+# full ref. BGCs (hybrid, complete)	4	4	2	2	2	2
+# full ref. BGCs (other, complete)	3	3	3	3	3	3
+# full ref. BGCs, single-contig	39	39	21	30	30	27
+# full ref. BGCs, single-contig (NRPS)	3	3	1	3	3	2
+# full ref. BGCs, single-contig (PKS)	7	7	0	3	3	2
+# full ref. BGCs, single-contig (RiPP)	15	15	10	13	13	12
+# full ref. BGCs, single-contig (terpene)	7	7	5	6	6	6
+# full ref. BGCs, single-contig (hybrid)	4	4	2	2	2	2
+# full ref. BGCs, single-contig (other)	3	3	3	3	3	3
+# full ref. BGCs, single-contig (complete)	39	39	21	30	30	27
+# full ref. BGCs, single-contig (NRPS, complete)	3	3	1	3	3	2
+# full ref. BGCs, single-contig (PKS, complete)	7	7	0	3	3	2
+# full ref. BGCs, single-contig (RiPP, complete)	15	15	10	13	13	12
+# full ref. BGCs, single-contig (terpene, complete)	7	7	5	6	6	6
+# full ref. BGCs, single-contig (hybrid, complete)	4	4	2	2	2	2
+# full ref. BGCs, single-contig (other, complete)	3	3	3	3	3	3
+# full ref. BGCs, multi-contig	0	0	0	0	0	0
+# full ref. BGCs, multi-contig (NRPS)	0	0	0	0	0	0
+# full ref. BGCs, multi-contig (PKS)	0	0	0	0	0	0
+# full ref. BGCs, multi-contig (RiPP)	0	0	0	0	0	0
+# full ref. BGCs, multi-contig (terpene)	0	0	0	0	0	0
+# full ref. BGCs, multi-contig (hybrid)	0	0	0	0	0	0
+# full ref. BGCs, multi-contig (other)	0	0	0	0	0	0
+# full ref. BGCs, multi-contig (complete)	0	0	0	0	0	0
+# full ref. BGCs, multi-contig (NRPS, complete)	0	0	0	0	0	0
+# full ref. BGCs, multi-contig (PKS, complete)	0	0	0	0	0	0
+# full ref. BGCs, multi-contig (RiPP, complete)	0	0	0	0	0	0
+# full ref. BGCs, multi-contig (terpene, complete)	0	0	0	0	0	0
+# full ref. BGCs, multi-contig (hybrid, complete)	0	0	0	0	0	0
+# full ref. BGCs, multi-contig (other, complete)	0	0	0	0	0	0
+# partial ref. BGCs	0	0	17	9	9	11
+# partial ref. BGCs (NRPS)	0	0	2	0	0	1
+# partial ref. BGCs (PKS)	0	0	7	4	4	5
+# partial ref. BGCs (RiPP)	0	0	5	2	2	3
+# partial ref. BGCs (terpene)	0	0	2	1	1	0
+# partial ref. BGCs (hybrid)	0	0	1	2	2	2
+# partial ref. BGCs (other)	0	0	0	0	0	0
+# partial ref. BGCs (complete)	0	0	17	9	9	11
+# partial ref. BGCs (NRPS, complete)	0	0	2	0	0	1
+# partial ref. BGCs (PKS, complete)	0	0	7	4	4	5
+# partial ref. BGCs (RiPP, complete)	0	0	5	2	2	3
+# partial ref. BGCs (terpene, complete)	0	0	2	1	1	0
+# partial ref. BGCs (hybrid, complete)	0	0	1	2	2	2
+# partial ref. BGCs (other, complete)	0	0	0	0	0	0
+# missed ref. BGCs	0	0	1	0	0	1
+# missed ref. BGCs (NRPS)	0	0	0	0	0	0
+# missed ref. BGCs (PKS)	0	0	0	0	0	0
+# missed ref. BGCs (RiPP)	0	0	0	0	0	0
+# missed ref. BGCs (terpene)	0	0	0	0	0	1
+# missed ref. BGCs (hybrid)	0	0	1	0	0	0
+# missed ref. BGCs (other)	0	0	0	0	0	0
+# missed ref. BGCs (complete)	0	0	1	0	0	1
+# missed ref. BGCs (NRPS, complete)	0	0	0	0	0	0
+# missed ref. BGCs (PKS, complete)	0	0	0	0	0	0
+# missed ref. BGCs (RiPP, complete)	0	0	0	0	0	0
+# missed ref. BGCs (terpene, complete)	0	0	0	0	0	1
+# missed ref. BGCs (hybrid, complete)	0	0	1	0	0	0
+# missed ref. BGCs (other, complete)	0	0	0	0	0	0
+Ref. BGC recovery rate	1.00	1.00	0.97	1.00	1.00	0.97
+Ref. BGC recovery rate (NRPS)	1.00	1.00	1.00	1.00	1.00	1.00
+Ref. BGC recovery rate (PKS)	1.00	1.00	1.00	1.00	1.00	1.00
+Ref. BGC recovery rate (RiPP)	1.00	1.00	1.00	1.00	1.00	1.00
+Ref. BGC recovery rate (terpene)	1.00	1.00	1.00	1.00	1.00	0.86
+Ref. BGC recovery rate (hybrid)	1.00	1.00	0.75	1.00	1.00	1.00
+Ref. BGC recovery rate (other)	1.00	1.00	1.00	1.00	1.00	1.00
+Ref. BGC recovery rate (complete)	1.00	1.00	0.97	1.00	1.00	0.97
+Ref. BGC recovery rate (NRPS, complete)	1.00	1.00	1.00	1.00	1.00	1.00
+Ref. BGC recovery rate (PKS, complete)	1.00	1.00	1.00	1.00	1.00	1.00
+Ref. BGC recovery rate (RiPP, complete)	1.00	1.00	1.00	1.00	1.00	1.00
+Ref. BGC recovery rate (terpene, complete)	1.00	1.00	1.00	1.00	1.00	0.86
+Ref. BGC recovery rate (hybrid, complete)	1.00	1.00	0.75	1.00	1.00	1.00
+Ref. BGC recovery rate (other, complete)	1.00	1.00	1.00	1.00	1.00	1.00
+# product type mismatches to ref.	0	0	0	0	0	0
+# unmapped BGCs to ref.	0	0	0	0	0	0

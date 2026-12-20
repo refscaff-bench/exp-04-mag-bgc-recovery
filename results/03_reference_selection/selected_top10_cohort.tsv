@@ -1,0 +1,11 @@
+lostf1_rank	dataset	organism_id	lost_f1	gt_bgcs	gsa_f1	mh_f1	mh_gf_pct	mh_contigs	resolved_taxid	selected_rank	staged_candidates	excluded_self_bp	final_outcome	ani_tool	downloaded_candidates	excluded_ani_gt_99	in_90_99_band	selected_ref_count	min_gt_ani	max_gt_ani	median_draft_ani	panel_dir
+3	plant_associated	448385.PRJNA28111	18	39	39	21	99.037	343	448385	genus	66	1	COMPLETED	skani	66	1	20	15	94.73	96.45	96.13	data/03_references/panels/448385.PRJNA28111
+11	marine	Vibrio_anguillarum_strain_90-11-286_genomic	8	8	8	0	29.598	545	55601	genus	1365	0	COMPLETED	skani	1365	1	23	15	98.23	98.7	97.47	data/03_references/panels/Vibrio_anguillarum_strain_90-11-286_genomic
+13	marine	Vibrio_natriegens_strain_CCUG_16374_genomic	8	8	8	0	87.110	1030	662	genus	1365	0	COMPLETED	skani	1365	1	27	15	96.08	98.2	97.66	data/03_references/panels/Vibrio_natriegens_strain_CCUG_16374_genomic
+14	marine	Shewanella_baltica_OS223_genomic	8	8	8	0	86.922	451	62322	genus	169	0	COMPLETED	skani	169	1	23	15	96.92	97.55	96.97	data/03_references/panels/Shewanella_baltica_OS223_genomic
+24	marine	Vibrio_coralliilyticus_OCN014_genomic	6	12	12	6	77.221	121	190893	genus	1365	0	COMPLETED	skani	1365	2	15	15	96.19	97.41	97.11	data/03_references/panels/Vibrio_coralliilyticus_OCN014_genomic
+30	marine	Alteromonas_mediterranea_strain_CP48_genomic	6	6	6	0	51.158	688	314275	genus	83	0	COMPLETED	skani	83	1	17	15	97.61	98.74	97.16	data/03_references/panels/Alteromonas_mediterranea_strain_CP48_genomic
+34	marine	Alteromonas_mediterranea_strain_CP49_genomic	5	5	5	0	10.340	200	314275	genus	83	0	COMPLETED	skani	83	2	16	15	97.5	98.61	96.02	data/03_references/panels/Alteromonas_mediterranea_strain_CP49_genomic
+40	marine	Alteromonas_macleodii_ATCC_27126_genomic	5	5	5	0	40.853	718	28108	genus	83	0	COMPLETED	skani	83	4	20	15	97.49	98.5	97.21	data/03_references/panels/Alteromonas_macleodii_ATCC_27126_genomic
+50	marine	Alteromonas_macleodii_str_Aegean_Sea_MED64_genomic	4	4	4	0	37.256	529	314275	genus	83	0	COMPLETED	skani	83	1	17	15	97.81	98.62	97.35	data/03_references/panels/Alteromonas_macleodii_str_Aegean_Sea_MED64_genomic
+64	marine	Alteromonas_macleodii_str_Black_Sea_11_genomic	3	3	3	0	78.322	1105	28108	genus	83	0	COMPLETED	skani	83	1	23	15	90.92	91.6	90.27	data/03_references/panels/Alteromonas_macleodii_str_Black_Sea_11_genomic

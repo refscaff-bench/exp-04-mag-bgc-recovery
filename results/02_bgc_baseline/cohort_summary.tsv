@@ -1,0 +1,4 @@
+dataset	triplets	bgc_bearing	gt_bgcs	gsa_full_single	gsa_partial	gsa_missed	mh_full_single	mh_full_multi	mh_partial	mh_missed	mh_raw_bgcs	mh_edge_incomplete	median_gsa_gf	median_mh_gf	median_mh_nga50
+marine	93	93	554	552	1	1	104	0	323	127	666	559	100.00	93.04	5924
+plant_associated	6	6	129	129	0	0	47	0	75	7	184	143	100.00	97.08	38318
+combined	99	99	683	681	1	1	151	0	398	134	850	702	100.00	93.52	6496

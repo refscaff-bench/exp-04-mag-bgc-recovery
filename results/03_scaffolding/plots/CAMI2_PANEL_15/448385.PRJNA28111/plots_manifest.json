@@ -1,0 +1,42 @@
+{
+  "generated_at_utc": "2026-12-20T15:54:33.018931+00:00",
+  "condition_id": "CAMI2_PANEL_15",
+  "sample_id": "448385.PRJNA28111",
+  "plots": [
+    {
+      "name": "bar_aunga_norm.png",
+      "path": "/results/plots/CAMI2_PANEL_15/448385.PRJNA28111/bar_aunga_norm.png",
+      "sha256": "sha256:0d76eb8f86335f815743f1a6949c7832edae9899ca00cf926830c6ff5e8f2010",
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111"
+    },
+    {
+      "name": "bar_n50.png",
+      "path": "/results/plots/CAMI2_PANEL_15/448385.PRJNA28111/bar_n50.png",
+      "sha256": "sha256:7baaee21850cc9ed519ed7bebfb06fc8a5fecb72ceb7f9cbecca5ca1983ac78e",
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111"
+    },
+    {
+      "name": "bar_contigs.png",
+      "path": "/results/plots/CAMI2_PANEL_15/448385.PRJNA28111/bar_contigs.png",
+      "sha256": "sha256:854e1a373145182cd2b9467fee09ee8238249c4b7e16807282342bf40187cc00",
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111"
+    },
+    {
+      "name": "bar_misassemblies.png",
+      "path": "/results/plots/CAMI2_PANEL_15/448385.PRJNA28111/bar_misassemblies.png",
+      "sha256": "sha256:7e6f61c922b15f24580e75543121ead5987a025c8f1bb788fed9f928e7775c92",
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111"
+    },
+    {
+      "name": "bar_bgc_4state.png",
+      "path": "/results/plots/CAMI2_PANEL_15/448385.PRJNA28111/bar_bgc_4state.png",
+      "sha256": "sha256:d6150af44b157c80b3b30164648e61506b95242e1777ac9ef0b5a7e6f39ac8b6",
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111"
+    }
+  ]
+}

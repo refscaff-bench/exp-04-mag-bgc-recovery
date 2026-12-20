@@ -1,0 +1,228 @@
+{
+  "generated_at_utc": "2026-12-20T15:54:35.751577+00:00",
+  "hostname": "bio05.studcs.uni-saarland.de",
+  "python_version": "3.11.15",
+  "config_path": "/results/provenance/resolved_config.yaml",
+  "config_sha256": "sha256:e487d9d72b4fd4d85f6abf0c5432b0e6a741c88de12178c54631301fb18704e8",
+  "manifest_path": "/config/samples.tsv",
+  "manifest_sha256": "sha256:a05625c26407fdc8b674c7b9961b5a1bcddda4a16d9c3038ac8911451bedc9de",
+  "steps": [
+    {
+      "step": {
+        "number": 1,
+        "name": "sanitization",
+        "display_name": "FASTA Sanitization",
+        "started_at": "2026-12-20T13:12:59.307633+00:00",
+        "finished_at": "2026-12-20T13:12:59.345493+00:00",
+        "duration_seconds": 0.038,
+        "status": "success"
+      },
+      "environment": {
+        "hostname": "bio05.studcs.uni-saarland.de",
+        "working_directory": "/results/work",
+        "python_version": "3.11.15"
+      },
+      "config": {},
+      "inputs": {
+        "target_fasta": {
+          "path": "/data/data/triplets/plant_associated/megahit/448385.PRJNA28111_megahit.fasta",
+          "sha256": "sha256:5053db6a36d18843f2b4f061b2ba91b92639aa7ac2bff175c4783ce0299d723b",
+          "size_bytes": 12946566
+        },
+        "reference_fasta": {
+          "path": "/data/data/triplets/plant_associated/ground_truth/448385.PRJNA28111.fasta",
+          "sha256": "sha256:25ba43f414b084494d6de52062e7b47d77059c54d5cbce5210b84b4370f6aa67",
+          "size_bytes": 13251037
+        },
+        "gsa_fasta": {
+          "path": "/data/data/triplets/plant_associated/gsa/448385.PRJNA28111_gsa.fasta",
+          "sha256": "sha256:64cb3af827a606bae817296dbddbe190aedda36ad519078a91f98783b790b234",
+          "size_bytes": 13251011
+        }
+      },
+      "parameters": {
+        "condition_id": "CAMI2_PANEL_15",
+        "sample_id": "448385.PRJNA28111",
+        "panel_top_k": 15,
+        "allowed_alphabet": "ATCGN",
+        "replace_char": "N"
+      },
+      "tool_versions": {},
+      "sample_results": {
+        "CAMI2_PANEL_15": {
+          "448385.PRJNA28111": {
+            "status": "success",
+            "guide_count": 15
+          }
+        }
+      },
+      "outputs": {
+        "files": [
+          {
+            "path": "/results/work/CAMI2_PANEL_15/448385.PRJNA28111/sanitized/target.fasta",
+            "sha256": "sha256:3f200222fd88483ab85e42956f2767e711785c3c23f6452842812aeb6e1085cf",
+            "size_bytes": 13162077
+          },
+          {
+            "path": "/results/work/CAMI2_PANEL_15/448385.PRJNA28111/sanitized/sanitization_manifest.json",
+            "sha256": "sha256:6dec8d31c321a2b91ed64fc96ce0cd2f8d239cbaf5059cad71dc46d74fcad9c4",
+            "size_bytes": 7837
+          }
+        ],
+        "flags": [],
+        "total_files": 2
+      },
+      "summary": {
+        "total_jobs": 1,
+        "succeeded": 1,
+        "partial": 0,
+        "failed": 0,
+        "human_readable": "Step 1 (FASTA Sanitization): 1/1 succeeded, 0 partial, 0 failed"
+      }
+    },
+    {
+      "step": {
+        "number": 3,
+        "name": "standardization",
+        "display_name": "Assembly Standardization",
+        "started_at": "2026-12-20T15:49:16.981209+00:00",
+        "finished_at": "2026-12-20T15:49:17.033651+00:00",
+        "duration_seconds": 0.052,
+        "status": "success"
+      },
+      "environment": {
+        "hostname": "bio05.studcs.uni-saarland.de",
+        "working_directory": "/results/work",
+        "python_version": "3.11.15"
+      },
+      "config": {},
+      "inputs": {},
+      "parameters": {
+        "condition_id": "CAMI2_PANEL_15",
+        "sample_id": "448385.PRJNA28111",
+        "gap_padding_mode": "native",
+        "fixed_gap_bp": 100
+      },
+      "tool_versions": {},
+      "sample_results": {
+        "CAMI2_PANEL_15": {
+          "448385.PRJNA28111": {
+            "status": "success",
+            "available_scaffolders": 3
+          }
+        }
+      },
+      "outputs": {
+        "files": [
+          {
+            "path": "/results/work/CAMI2_PANEL_15/448385.PRJNA28111/standardized/assemblies_manifest.json",
+            "sha256": "sha256:0c19bd53bf4a4879fe2b22bd4e84ec2b284d994bf8b6914ba83acd2c4da444d0",
+            "size_bytes": 1901
+          },
+          {
+            "path": "/results/work/CAMI2_PANEL_15/448385.PRJNA28111/standardized/Reference.fasta",
+            "sha256": "sha256:25ba43f414b084494d6de52062e7b47d77059c54d5cbce5210b84b4370f6aa67",
+            "size_bytes": 13251037
+          },
+          {
+            "path": "/results/work/CAMI2_PANEL_15/448385.PRJNA28111/standardized/GSA.fasta",
+            "sha256": "sha256:64cb3af827a606bae817296dbddbe190aedda36ad519078a91f98783b790b234",
+            "size_bytes": 13251011
+          },
+          {
+            "path": "/results/work/CAMI2_PANEL_15/448385.PRJNA28111/standardized/Target.fasta",
+            "sha256": "sha256:3f200222fd88483ab85e42956f2767e711785c3c23f6452842812aeb6e1085cf",
+            "size_bytes": 13162077
+          },
+          {
+            "path": "/results/work/CAMI2_PANEL_15/448385.PRJNA28111/standardized/Medusa.fasta",
+            "sha256": "sha256:acca5432ca0701a9184ac0ffd867179778b61b1f57a8fa94f99362771c75b2a5",
+            "size_bytes": 13173921
+          },
+          {
+            "path": "/results/work/CAMI2_PANEL_15/448385.PRJNA28111/standardized/Multi-CSAR.fasta",
+            "sha256": "sha256:79c65deef86fe9528f5d9e54a045b69f1a398695650262739d9377a002f73199",
+            "size_bytes": 13187061
+          },
+          {
+            "path": "/results/work/CAMI2_PANEL_15/448385.PRJNA28111/standardized/Ragout.fasta",
+            "sha256": "sha256:5d3db9762979a8a0b670bcf9c601667729bbc6fe1d36369e7ef003b4a4cf13da",
+            "size_bytes": 14350069
+          }
+        ],
+        "flags": [],
+        "total_files": 7
+      },
+      "summary": {
+        "total_jobs": 1,
+        "succeeded": 1,
+        "partial": 0,
+        "failed": 0,
+        "human_readable": "Step 3 (Assembly Standardization): 1/1 succeeded, 0 partial, 0 failed"
+      }
+    },
+    {
+      "step": {
+        "number": 6,
+        "name": "reporting",
+        "display_name": "Metrics, Provenance & Reporting",
+        "started_at": "2026-12-20T15:54:35.748455+00:00",
+        "finished_at": "2026-12-20T15:54:35.750185+00:00",
+        "duration_seconds": 0.002,
+        "status": "success"
+      },
+      "environment": {
+        "hostname": "bio05.studcs.uni-saarland.de",
+        "working_directory": "/results/work",
+        "python_version": "3.11.15"
+      },
+      "config": {
+        "config_path": "/results/provenance/resolved_config.yaml",
+        "config_sha256": "sha256:e487d9d72b4fd4d85f6abf0c5432b0e6a741c88de12178c54631301fb18704e8",
+        "manifest_path": "/config/samples.tsv",
+        "manifest_sha256": "sha256:a05625c26407fdc8b674c7b9961b5a1bcddda4a16d9c3038ac8911451bedc9de"
+      },
+      "inputs": {},
+      "parameters": {},
+      "tool_versions": {},
+      "sample_results": {},
+      "outputs": {
+        "files": [
+          {
+            "path": "/results/summary_tables/quast_metrics.tsv",
+            "sha256": "sha256:a534eb53787e2487a4ea84919e7a5d5cdf495749612e3cd4081e6006d9d999be",
+            "size_bytes": 957
+          },
+          {
+            "path": "/results/summary_tables/quast_metrics.csv",
+            "sha256": "sha256:a0831c1de54c145850203d0345ebdff7d69fae08cc3cf75d671ed20d8760b7a2",
+            "size_bytes": 957
+          },
+          {
+            "path": "/results/summary_tables/bgc_metrics.tsv",
+            "sha256": "sha256:7104d7594443a926cb1b394a6330dac398a6aa1fab1d6e34288b8b2af7b5ed7f",
+            "size_bytes": 639
+          },
+          {
+            "path": "/results/summary_tables/bgc_metrics.csv",
+            "sha256": "sha256:5003f01b20d8a91ecac922c7da36db3efbe7c25f398881b57261730f6b6350bc",
+            "size_bytes": 639
+          },
+          {
+            "path": "/results/summary_tables/failure_audit.tsv",
+            "sha256": "sha256:b3eace13bea869b0d7c0fd0ceead3457d8983cdb7f847ea41e5ec247b0bf2db6",
+            "size_bytes": 2532
+          },
+          {
+            "path": "/results/summary_tables/portal_export.json",
+            "sha256": "sha256:e74d9b3581f4182352a475265f1030bd3bec6b5abbb86e02941bbf659476c389",
+            "size_bytes": 8035
+          }
+        ],
+        "flags": [],
+        "total_files": 6
+      },
+      "summary": {}
+    }
+  ]
+}

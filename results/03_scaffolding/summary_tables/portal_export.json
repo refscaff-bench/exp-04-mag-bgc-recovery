@@ -1,0 +1,224 @@
+{
+  "generated_at_utc": "2026-12-20T15:54:35.747866+00:00",
+  "experiment": {
+    "description": "Proof-of-principle evaluation of reference-guided scaffolding (MeDuSa, Multi-CSAR, Ragout) on the highest LostF1 CAMI2 MAG meeting the 15-reference [90.0, 99.0]% ANI panel criterion.",
+    "id": "exp-04",
+    "title": "CAMI2 MAG Scaffolding, GSA Ceiling, and BGC Recovery (448385.PRJNA28111)"
+  },
+  "mining_enabled": true,
+  "mining_tools": [
+    "antismash"
+  ],
+  "scaffolders": [
+    "medusa",
+    "multicsar",
+    "ragout"
+  ],
+  "quast_metrics": [
+    {
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111",
+      "group": "plant_associated",
+      "assembly": "Reference",
+      "contigs": 1.0,
+      "total_length": 13033779.0,
+      "N50": 13033779.0,
+      "NGA50": 13033779.0,
+      "auNGA": 13033779.0,
+      "auNGA_norm": 1.0,
+      "genome_fraction_pct": 100.0,
+      "misassemblies": 0.0,
+      "ns_per_100kbp": 0.0
+    },
+    {
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111",
+      "group": "plant_associated",
+      "assembly": "GSA",
+      "contigs": 1.0,
+      "total_length": 13033770.0,
+      "N50": 13033770.0,
+      "NGA50": 13033770.0,
+      "auNGA": 13033761.0,
+      "auNGA_norm": 0.999998619,
+      "genome_fraction_pct": 100.0,
+      "misassemblies": 0.0,
+      "ns_per_100kbp": 0.0
+    },
+    {
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111",
+      "group": "plant_associated",
+      "assembly": "Target",
+      "contigs": 343.0,
+      "total_length": 12941664.0,
+      "N50": 80421.0,
+      "NGA50": 80421.0,
+      "auNGA": 82835.4,
+      "auNGA_norm": 0.00635544,
+      "genome_fraction_pct": 99.037,
+      "misassemblies": 12.0,
+      "ns_per_100kbp": 0.0
+    },
+    {
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111",
+      "group": "plant_associated",
+      "assembly": "Medusa",
+      "contigs": 15.0,
+      "total_length": 12957764.0,
+      "N50": 12726508.0,
+      "NGA50": 452697.0,
+      "auNGA": 518950.3,
+      "auNGA_norm": 0.0398157971,
+      "genome_fraction_pct": 99.011,
+      "misassemblies": 78.0,
+      "ns_per_100kbp": 124.25
+    },
+    {
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111",
+      "group": "plant_associated",
+      "assembly": "Multi-CSAR",
+      "contigs": 5.0,
+      "total_length": 12970817.0,
+      "N50": 7970291.0,
+      "NGA50": 460238.0,
+      "auNGA": 614793.4,
+      "auNGA_norm": 0.0471692362,
+      "genome_fraction_pct": 98.992,
+      "misassemblies": 69.0,
+      "ns_per_100kbp": 258.27
+    },
+    {
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111",
+      "group": "plant_associated",
+      "assembly": "Ragout",
+      "contigs": 3.0,
+      "total_length": 14114746.0,
+      "N50": 8699530.0,
+      "NGA50": 318585.0,
+      "auNGA": 360386.7,
+      "auNGA_norm": 0.027650208,
+      "genome_fraction_pct": 96.803,
+      "misassemblies": 60.0,
+      "ns_per_100kbp": 10451.68
+    }
+  ],
+  "bgc_metrics": [
+    {
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111",
+      "group": "plant_associated",
+      "assembly": "Reference",
+      "Raw_BGCs": 39.0,
+      "F_single": 39.0,
+      "F_multi": 0.0,
+      "Partial": 0.0,
+      "Missed": 0.0,
+      "LostF1": 18.0,
+      "CCF": null
+    },
+    {
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111",
+      "group": "plant_associated",
+      "assembly": "GSA",
+      "Raw_BGCs": 39.0,
+      "F_single": 39.0,
+      "F_multi": 0.0,
+      "Partial": 0.0,
+      "Missed": 0.0,
+      "LostF1": 18.0,
+      "CCF": null
+    },
+    {
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111",
+      "group": "plant_associated",
+      "assembly": "Target",
+      "Raw_BGCs": 54.0,
+      "F_single": 21.0,
+      "F_multi": 0.0,
+      "Partial": 17.0,
+      "Missed": 1.0,
+      "LostF1": 18.0,
+      "CCF": null
+    },
+    {
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111",
+      "group": "plant_associated",
+      "assembly": "Medusa",
+      "Raw_BGCs": 40.0,
+      "F_single": 30.0,
+      "F_multi": 0.0,
+      "Partial": 9.0,
+      "Missed": 0.0,
+      "LostF1": 18.0,
+      "CCF": 0.5
+    },
+    {
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111",
+      "group": "plant_associated",
+      "assembly": "Multi-CSAR",
+      "Raw_BGCs": 40.0,
+      "F_single": 30.0,
+      "F_multi": 0.0,
+      "Partial": 9.0,
+      "Missed": 0.0,
+      "LostF1": 18.0,
+      "CCF": 0.5
+    },
+    {
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111",
+      "group": "plant_associated",
+      "assembly": "Ragout",
+      "Raw_BGCs": 37.0,
+      "F_single": 27.0,
+      "F_multi": 0.0,
+      "Partial": 11.0,
+      "Missed": 1.0,
+      "LostF1": 18.0,
+      "CCF": 0.3333333333
+    }
+  ],
+  "failure_audit": [
+    {
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111",
+      "scaffolder": "medusa",
+      "status": "SUCCESS",
+      "exit_code": 0,
+      "wall_seconds": 1435.941,
+      "output_bytes": 12957965,
+      "output_sha256": "sha256:265bd0dc1a3b8f1c026f03392792b15f759fd2f86849618c9660c641da0e2874",
+      "stderr_tail": "uilding the network...done. ------------------------------------------------------------------------------------------------------------------------ Cleaning the network...Candidate cover size: 323 Candidate cover size: 324 Candidate cover size: 326 Candidate cover size: 328 Candidate cover size: 326 Best cover size: 328 done. ------------------------------------------------------------------------------------------------------------------------ Scaffolds File saved: /results/work/CAMI2_PANEL_15/448385.PRJNA28111/scaffold/medusa/scaffolds.fasta ------------------------------------------------------------------------------------------------------------------------ Number of scaffolds: 15 (singletons = 7, multi-contig scaffold = 8)  from 343 initial fragments. Total length of the jointed fragments: 12913971 Computing N50 on 15 sequences. N50: 1.2726508E7 ---------------------- Summary File saved: /results/work/CAMI2_PANEL_15/448385.PRJNA28111/scaffold/medusa/workdir/target.fasta_SUMMARY "
+    },
+    {
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111",
+      "scaffolder": "multicsar",
+      "status": "SUCCESS",
+      "exit_code": 0,
+      "wall_seconds": 455.794,
+      "output_bytes": 13186996,
+      "output_sha256": "sha256:b8420a67f26533d040949bfc0c75375c8407d8a76be494c144ebed52137b2591",
+      "stderr_tail": ".csar success. # reading... # padding car graph... # merging car graph to result graph... # now resultGraph size: 678 # open ref11_out/csar_out/scaffolds.nuc.csar success. # reading... # padding car graph... # merging car graph to result graph... # now resultGraph size: 678 # open ref12_out/csar_out/scaffolds.nuc.csar success. # reading... # padding car graph... # merging car graph to result graph... # now resultGraph size: 678 # open ref13_out/csar_out/scaffolds.nuc.csar success. # reading... # padding car graph... # merging car graph to result graph... # now resultGraph size: 678 # open ref14_out/csar_out/scaffolds.nuc.csar success. # reading... # padding car graph... # merging car graph to result graph... # now resultGraph size: 678 # open ref15_out/csar_out/scaffolds.nuc.csar success. # reading... # padding car graph... # merging car graph to result graph... # now resultGraph size: 680 # padding resultGraph # SHOW GRAPH # SHOW CONTIG +++ Blossom Recover +++ --- Blossom Recover --- "
+    },
+    {
+      "condition_id": "CAMI2_PANEL_15",
+      "sample_id": "448385.PRJNA28111",
+      "scaffolder": "ragout",
+      "status": "SUCCESS",
+      "exit_code": 0,
+      "wall_seconds": 9364.663,
+      "output_bytes": 14350069,
+      "output_sha256": "sha256:5d3db9762979a8a0b670bcf9c601667729bbc6fe1d36369e7ef003b4a4cf13da",
+      "stderr_tail": null
+    }
+  ]
+}

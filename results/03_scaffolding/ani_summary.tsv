@@ -1,0 +1,16 @@
+query	guide_file	method	ani_pct	anti_leakage_pass
+Reference	GCA_051475585.1.fasta	skani	96.4500	true
+Reference	GCA_051520435.1.fasta	skani	96.3100	true
+Reference	GCA_051526795.1.fasta	skani	96.3100	true
+Reference	GCA_052075895.1.fasta	skani	96.3100	true
+Reference	GCA_051525245.1.fasta	skani	96.2000	true
+Reference	GCA_051521415.1.fasta	skani	96.2000	true
+Reference	GCA_051530145.1.fasta	skani	96.2000	true
+Reference	GCA_051527395.1.fasta	skani	96.2000	true
+Reference	GCA_051521635.1.fasta	skani	96.1500	true
+Reference	GCA_051524395.1.fasta	skani	95.9900	true
+Reference	GCA_051520455.1.fasta	skani	95.8300	true
+Reference	GCA_051527405.1.fasta	skani	95.8300	true
+Reference	GCA_051530205.1.fasta	skani	95.8300	true
+Reference	GCA_051520915.1.fasta	skani	95.8100	true
+Reference	GCA_051521405.1.fasta	skani	94.7300	true

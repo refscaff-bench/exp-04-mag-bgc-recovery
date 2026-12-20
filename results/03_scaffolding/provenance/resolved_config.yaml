@@ -1,0 +1,66 @@
+ani:
+  anti_leakage_max_ani: 99.0
+  enabled: true
+  method: skani
+conditions:
+- ani_band:
+  - 90.0
+  - 99.0
+  condition_id: CAMI2_PANEL_15
+  medusa_params:
+    distance_estimation: false
+    random_rounds: 5
+    weighting_w2: false
+  multicsar_params:
+    aligner: nuc
+    weighting: false
+  panel_top_k: 15
+  ragout_params:
+    include_unplaced: false
+    refine: false
+    repeats: false
+    solid_scaffolds: false
+    synteny_blocks_schedule:
+    - - 5000
+      - 500
+      - 100
+    tree_mode: auto_ani_nj
+  standardization:
+    fixed_gap_bp: 100
+    gap_padding_mode: native
+execution:
+  keep_workdirs: false
+  scaffolder_timeout_sec: 14400
+  threads_per_job: 4
+experiment:
+  description: Proof-of-principle evaluation of reference-guided scaffolding (MeDuSa,
+    Multi-CSAR, Ragout) on the highest LostF1 CAMI2 MAG meeting the 15-reference [90.0,
+    99.0]% ANI panel criterion.
+  id: exp-04
+  title: CAMI2 MAG Scaffolding, GSA Ceiling, and BGC Recovery (448385.PRJNA28111)
+mining:
+  antismash_genefinding: prodigal
+  bgc_quast:
+    bgc_level: region
+    edge_distance: 100
+    merge_distance: 0
+    min_bgc_length: 0
+  enabled: true
+  tools:
+  - antismash
+  use_precomputed_baseline: true
+paths:
+  data_root: /data
+  databases_dir: /databases
+  results_dir: /results
+  samples_tsv: /config/samples.tsv
+  work_dir: /results/work
+sanitization:
+  allowed_alphabet: ATCGN
+  enforce_unique_headers_for_ragout: true
+  replace_char: N
+scaffolders:
+  enabled:
+  - medusa
+  - multicsar
+  - ragout

@@ -1,0 +1,7 @@
+condition_id	sample_id	group	assembly	Raw_BGCs	F_single	F_multi	Partial	Missed	LostF1	CCF
+CAMI2_PANEL_15	448385.PRJNA28111	plant_associated	Reference	39.0	39.0	0.0	0.0	0.0	18.0	NaN
+CAMI2_PANEL_15	448385.PRJNA28111	plant_associated	GSA	39.0	39.0	0.0	0.0	0.0	18.0	NaN
+CAMI2_PANEL_15	448385.PRJNA28111	plant_associated	Target	54.0	21.0	0.0	17.0	1.0	18.0	NaN
+CAMI2_PANEL_15	448385.PRJNA28111	plant_associated	Medusa	40.0	30.0	0.0	9.0	0.0	18.0	0.5
+CAMI2_PANEL_15	448385.PRJNA28111	plant_associated	Multi-CSAR	40.0	30.0	0.0	9.0	0.0	18.0	0.5
+CAMI2_PANEL_15	448385.PRJNA28111	plant_associated	Ragout	37.0	27.0	0.0	11.0	1.0	18.0	0.3333333333333333

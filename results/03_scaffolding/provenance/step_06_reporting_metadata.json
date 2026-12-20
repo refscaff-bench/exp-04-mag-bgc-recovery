@@ -1,0 +1,63 @@
+{
+  "step": {
+    "number": 6,
+    "name": "reporting",
+    "display_name": "Metrics, Provenance & Reporting",
+    "started_at": "2026-12-20T15:54:35.748455+00:00",
+    "finished_at": "2026-12-20T15:54:35.750185+00:00",
+    "duration_seconds": 0.002,
+    "status": "success"
+  },
+  "environment": {
+    "hostname": "bio05.studcs.uni-saarland.de",
+    "working_directory": "/results/work",
+    "python_version": "3.11.15"
+  },
+  "config": {
+    "config_path": "/results/provenance/resolved_config.yaml",
+    "config_sha256": "sha256:e487d9d72b4fd4d85f6abf0c5432b0e6a741c88de12178c54631301fb18704e8",
+    "manifest_path": "/config/samples.tsv",
+    "manifest_sha256": "sha256:a05625c26407fdc8b674c7b9961b5a1bcddda4a16d9c3038ac8911451bedc9de"
+  },
+  "inputs": {},
+  "parameters": {},
+  "tool_versions": {},
+  "sample_results": {},
+  "outputs": {
+    "files": [
+      {
+        "path": "/results/summary_tables/quast_metrics.tsv",
+        "sha256": "sha256:a534eb53787e2487a4ea84919e7a5d5cdf495749612e3cd4081e6006d9d999be",
+        "size_bytes": 957
+      },
+      {
+        "path": "/results/summary_tables/quast_metrics.csv",
+        "sha256": "sha256:a0831c1de54c145850203d0345ebdff7d69fae08cc3cf75d671ed20d8760b7a2",
+        "size_bytes": 957
+      },
+      {
+        "path": "/results/summary_tables/bgc_metrics.tsv",
+        "sha256": "sha256:7104d7594443a926cb1b394a6330dac398a6aa1fab1d6e34288b8b2af7b5ed7f",
+        "size_bytes": 639
+      },
+      {
+        "path": "/results/summary_tables/bgc_metrics.csv",
+        "sha256": "sha256:5003f01b20d8a91ecac922c7da36db3efbe7c25f398881b57261730f6b6350bc",
+        "size_bytes": 639
+      },
+      {
+        "path": "/results/summary_tables/failure_audit.tsv",
+        "sha256": "sha256:b3eace13bea869b0d7c0fd0ceead3457d8983cdb7f847ea41e5ec247b0bf2db6",
+        "size_bytes": 2532
+      },
+      {
+        "path": "/results/summary_tables/portal_export.json",
+        "sha256": "sha256:e74d9b3581f4182352a475265f1030bd3bec6b5abbb86e02941bbf659476c389",
+        "size_bytes": 8035
+      }
+    ],
+    "flags": [],
+    "total_files": 6
+  },
+  "summary": {}
+}

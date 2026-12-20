@@ -1,0 +1,70 @@
+# RefScaff-Bench Experiment 04: CAMI2 MAG Scaffolding & BGC Recovery
+# Proof-of-principle case study (Rank 3: 448385.PRJNA28111) using default tool parameters.
+
+experiment:
+  id: exp-04
+  title: "CAMI2 MAG Scaffolding, GSA Ceiling, and BGC Recovery (448385.PRJNA28111)"
+  description: "Proof-of-principle evaluation of reference-guided scaffolding (MeDuSa, Multi-CSAR, Ragout) on the highest LostF1 CAMI2 MAG meeting the 15-reference [90.0, 99.0]% ANI panel criterion."
+
+paths:
+  samples_tsv: /config/samples.tsv
+  data_root: /data
+  results_dir: /results
+  work_dir: /results/work
+  databases_dir: /databases
+
+sanitization:
+  allowed_alphabet: ATCGN
+  replace_char: N
+  enforce_unique_headers_for_ragout: true
+
+scaffolders:
+  enabled:
+    - medusa
+    - multicsar
+    - ragout
+
+conditions:
+  - condition_id: CAMI2_PANEL_15
+    panel_top_k: 15
+    ani_band: [90.0, 99.0]
+    medusa_params:
+      distance_estimation: false
+      weighting_w2: false
+      random_rounds: 5
+    multicsar_params:
+      aligner: nuc
+      weighting: false
+    ragout_params:
+      tree_mode: auto_ani_nj
+      synteny_blocks_schedule:
+        - [5000, 500, 100]
+      refine: false
+      solid_scaffolds: false
+      repeats: false
+      include_unplaced: false
+    standardization:
+      gap_padding_mode: native
+      fixed_gap_bp: 100
+
+ani:
+  enabled: true
+  method: skani
+  anti_leakage_max_ani: 99.0
+
+mining:
+  enabled: true
+  tools:
+    - antismash
+  use_precomputed_baseline: true
+  antismash_genefinding: prodigal
+  bgc_quast:
+    merge_distance: 0
+    min_bgc_length: 0
+    edge_distance: 100
+    bgc_level: region
+
+execution:
+  threads_per_job: 4
+  scaffolder_timeout_sec: 14400
+  keep_workdirs: false

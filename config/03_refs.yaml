@@ -1,0 +1,32 @@
+inputs:
+  baseline_tsv: "results/02_bgc_baseline/triplet_bgc_baseline.tsv"
+  selected_triplets_tsv: "results/01_triplet_selection/selected_triplets.tsv"
+  triplets_dir: "data/triplets"
+  assembly_summary: "data/raw/ncbi/assembly_summary_genbank.txt"
+  taxonomy_dir: "data/raw/ncbi/taxonomy"
+  cami2_metadata:
+    marine:
+      genome_to_id: "data/raw/gsa_assemblies/marine_gsa/genome_to_id.tsv"
+      metadata: "data/raw/gsa_assemblies/marine_gsa/metadata.tsv"
+    plant_associated:
+      genome_to_id: "data/raw/gsa_assemblies/plant_associated_gsa/genome_to_id.tsv"
+      metadata: "data/raw/gsa_assemblies/plant_associated_gsa/metadata.tsv"
+
+filtering:
+  assembly_levels: ["Complete Genome", "Chromosome"]
+  version_status: "latest"
+  max_contig_count: 10
+  min_refs: 15
+  top_k: 15
+  species_early_stop: 30
+  ani_min: 90.0
+  ani_max: 99.0
+  mummer_prefilter_ani: 85.0
+  mummer_always_if_le: 40
+  target_cohort_size: 10
+
+outputs:
+  results_dir: "results/03_reference_selection"
+  staging_dir: "data/03_references/staging"
+  panels_dir: "data/03_references/panels"
+  logs_dir: "logs/03_reference_selection"

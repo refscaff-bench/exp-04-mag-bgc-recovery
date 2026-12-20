@@ -1,0 +1,100 @@
+lostf1_rank	dataset	organism_id	lost_f1	gt_bgcs	gsa_f1	mh_f1	mh_gf_pct	mh_contigs	resolved_taxid	selected_rank	staged_candidates	excluded_self_bp	final_outcome	ani_tool	downloaded_candidates	excluded_ani_gt_99	in_90_99_band	selected_ref_count	min_gt_ani	max_gt_ani	median_draft_ani	panel_dir
+1	plant_associated	1214242.PRJNA171216	35	40	40	5	89.140	1011	1214242	genus	1616	1	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	1616	2	1	0				
+2	marine	Salinispora_tropica_CNB-440_genomic	19	19	19	0	97.596	890	168695	genus	1	0	INSUFFICIENT_METADATA									
+3	plant_associated	448385.PRJNA28111	18	39	39	21	99.037	343	448385	genus	66	1	COMPLETED	skani	66	1	20	15	94.73	96.45	96.13	data/03_references/panels/448385.PRJNA28111
+4	marine	Streptomyces_pactum_strain_KLBMP_5084_genomic	18	36	36	18	94.418	320	1883	genus	1617	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	1617	2	8	0				
+5	plant_associated	208439.PRJNA251529	18	32	32	14	99.285	229	208439	genus	52	1	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	52	0	10	0				
+6	marine	Hahella_chejuensis_KCTC_2396_genomic	17	17	17	0	97.404	1549	158327	genus	7	0	INSUFFICIENT_METADATA									
+7	marine	Rhodococcus_sp_B7740_genomic	16	16	16	0	96.198	1351	1564114	genus	199	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	199	1	0	0				
+8	marine	Shewanella_piezotolerans_WP3_genomic	10	10	10	0	90.686	1887	404011	genus	169	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	169	1	0	0				
+9	marine	Hydrogenophaga_sp_LPB0072_genomic	10	10	10	0	89.778	1950	1763535	genus	21	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	21	1	0	0				
+10	marine	Rhodoferax_ferrireducens_T118_genomic	9	9	9	0	91.999	1806	192843	genus	16	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	16	1	1	0				
+11	marine	Vibrio_anguillarum_strain_90-11-286_genomic	8	8	8	0	29.598	545	55601	genus	1365	0	COMPLETED	skani	1365	1	23	15	98.23	98.7	97.47	data/03_references/panels/Vibrio_anguillarum_strain_90-11-286_genomic
+12	marine	Ruegeria_pomeroyi_DSS-3_genomic	8	9	8	0	92.083	1652	89184	genus	14	0	INSUFFICIENT_METADATA									
+13	marine	Vibrio_natriegens_strain_CCUG_16374_genomic	8	8	8	0	87.110	1030	662	genus	1365	0	COMPLETED	skani	1365	1	27	15	96.08	98.2	97.66	data/03_references/panels/Vibrio_natriegens_strain_CCUG_16374_genomic
+14	marine	Shewanella_baltica_OS223_genomic	8	8	8	0	86.922	451	62322	genus	169	0	COMPLETED	skani	169	1	23	15	96.92	97.55	96.97	data/03_references/panels/Shewanella_baltica_OS223_genomic
+15	marine	Octadecabacter_antarcticus_307_genomic	8	9	9	1	91.307	764	1217908	genus	4	0	INSUFFICIENT_METADATA									
+16	marine	Marinobacter_sp_BSs20148_genomic	8	8	8	0	96.813	1010	490759	genus	69	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	69	1	5	0				
+17	marine	Nitrosococcus_halophilus_Nc_4_genomic	7	11	11	4	85.260	193	133539	genus	4	0	INSUFFICIENT_METADATA									
+18	marine	Thiocystis_violascens_DSM_198_genomic	7	7	7	0	95.337	450	73141	genus	1	0	INSUFFICIENT_METADATA									
+19	marine	Roseibacterium_elongatum_DSM_19469_genomic	7	9	9	2	99.250	294	159346	genus	3	0	INSUFFICIENT_METADATA									
+20	marine	Bacillus_infantis_NRRL_B-14911_genomic	7	7	7	0	97.456	988	324767	genus	2864	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	2863	1	3	0				
+21	marine	Cycloclasticus_zancles_78-ME_genomic	6	6	6	0	28.061	126	1329899	genus	3	0	INSUFFICIENT_METADATA									
+22	marine	Pseudomonas_balearica_DSM_6083_genomic	6	6	6	0	86.909	1821	316	species	46	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	46	0	0	0				
+23	marine	Dokdonia_donghaensis_DSW-1_genomic	6	6	6	0	76.939	1376	326319	genus	6	0	INSUFFICIENT_METADATA									
+24	marine	Vibrio_coralliilyticus_OCN014_genomic	6	12	12	6	77.221	121	190893	genus	1365	0	COMPLETED	skani	1365	2	15	15	96.19	97.41	97.11	data/03_references/panels/Vibrio_coralliilyticus_OCN014_genomic
+25	marine	Shewanella_halifaxensis_HAW-EB4_genomic	6	9	9	3	94.075	172	271098	genus	169	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	169	1	0	0				
+26	marine	Oleispira_antarctica_RB-8_genomic	6	6	6	0	84.991	1840	188908	genus	1	0	INSUFFICIENT_METADATA									
+27	marine	Marinobacter_similis_A3d10_genomic	6	6	6	0	97.221	983	1420916	genus	69	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	69	1	3	0				
+28	marine	Desulfovibrio_salexigens_DSM_2638_genomic	6	6	6	0	90.616	1705	880	genus	15	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	15	1	0	0				
+29	marine	Desulfovibrio_desulfuricans_ND132_genomic	6	6	6	0	92.177	1374	876	genus	26	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	26	0	0	0				
+30	marine	Alteromonas_mediterranea_strain_CP48_genomic	6	6	6	0	51.158	688	314275	genus	83	0	COMPLETED	skani	83	1	17	15	97.61	98.74	97.16	data/03_references/panels/Alteromonas_mediterranea_strain_CP48_genomic
+31	marine	Desulfovibrio_africanus_str_Walvis_Bay_genomic	6	7	7	1	97.039	281	873	genus	1	0	INSUFFICIENT_METADATA									
+32	marine	Methylomonas_methanica_MC09_genomic	6	13	13	7	97.237	114	421	genus	28	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	28	1	0	0				
+33	marine	Prochlorococcus_marinus_str_MIT_9313_genomic	5	5	5	0	81.535	1009	1219	species	34	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	34	1	5	0				
+34	marine	Alteromonas_mediterranea_strain_CP49_genomic	5	5	5	0	10.340	200	314275	genus	83	0	COMPLETED	skani	83	2	16	15	97.5	98.61	96.02	data/03_references/panels/Alteromonas_mediterranea_strain_CP49_genomic
+35	marine	Pelobacter_carbinolicus_DSM_2380_genomic	5	8	8	3	96.051	154	19	genus	4	0	INSUFFICIENT_METADATA									
+36	marine	Cycloclasticus_sp_P1_genomic	5	5	5	0	87.105	271	34067	genus	3	0	INSUFFICIENT_METADATA									
+37	marine	Desulfobacterium_autotrophicum_HRM2_genomic	5	12	12	7	97.101	160	2296	genus	1	0	INSUFFICIENT_METADATA									
+38	marine	Nonlabens_dokdonensis_DSW-6_genomic	5	5	5	0	97.675	343	328515	genus	13	0	INSUFFICIENT_METADATA									
+39	plant_associated	LjRoot177	5	5	5	0	94.317	1220	46913	genus	36	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	36	0	0	0				
+40	marine	Alteromonas_macleodii_ATCC_27126_genomic	5	5	5	0	40.853	718	28108	genus	83	0	COMPLETED	skani	83	4	20	15	97.49	98.5	97.21	data/03_references/panels/Alteromonas_macleodii_ATCC_27126_genomic
+41	marine	Shewanella_sp_ANA-3_genomic	5	8	8	3	88.564	164	94122	genus	169	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	169	1	8	0				
+42	plant_associated	498211.PRJNA28329	5	7	7	2	97.841	360	498211	genus	9	1	INSUFFICIENT_METADATA									
+43	marine	Novosphingobium_sp_PP1Y_genomic	5	6	6	1	97.468	320	702113	genus	47	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	47	1	1	0				
+44	marine	Synechococcus_sp_WH_7803_genomic	5	5	5	0	97.597	424	32051	genus	102	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	102	1	1	0				
+45	marine	Synechococcus_sp_CC9902_genomic	5	5	5	0	98.340	256	316279	genus	102	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	102	1	0	0				
+46	marine	Paraoerskovia_marina_strain_DSM_22126_genomic	5	5	5	0	96.838	590	545619	genus	2	0	INSUFFICIENT_METADATA									
+47	marine	Thermosipho_sp_1063_genomic	4	4	4	0	88.962	705	2420	genus	6	0	INSUFFICIENT_METADATA									
+48	marine	Maribacter_sp_1_2014MBL_MicDiv_genomic	4	4	4	0	40.343	721	1644130	genus	22	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	22	1	3	0				
+49	marine	Colwellia_sp_MT41_genomic	4	4	4	0	94.413	962	58049	genus	9	0	INSUFFICIENT_METADATA									
+50	marine	Alteromonas_macleodii_str_Aegean_Sea_MED64_genomic	4	4	4	0	37.256	529	314275	genus	83	0	COMPLETED	skani	83	1	17	15	97.81	98.62	97.35	data/03_references/panels/Alteromonas_macleodii_str_Aegean_Sea_MED64_genomic
+51	marine	Flavobacteriaceae_bacterium_UJ101_genomic	4	5	4	0	82.131	1321	1150389	no rank	19	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	19	1	0	0				
+52	marine	Zunongwangia_profunda_SM-A87_genomic	4	4	4	0	90.320	1992	398743	genus	4	0	INSUFFICIENT_METADATA									
+53	marine	Oscillibacter_valericigenes_Sjm18-20_genomic	4	4	4	0	93.516	791	351091	genus	3	0	INSUFFICIENT_METADATA									
+54	marine	Maribacter_sp_MAR_2009_60_genomic	4	4	4	0	73.918	1026	1250153	genus	22	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	22	1	3	0				
+55	marine	Glaciecola_nitratireducens_FR1064_genomic	4	4	4	0	98.845	253	300231	genus	1	0	INSUFFICIENT_METADATA									
+56	marine	Draconibacterium_orientale_strain_FH5_genomic	4	4	4	0	98.217	388	1168034	genus	28	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	28	1	2	0				
+57	marine	Cellulophaga_baltica_NN016038_genomic	4	4	4	0	52.878	870	76594	genus	19	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	19	1	4	0				
+58	marine	Owenweeksia_hongkongensis_DSM_17368_genomic	4	6	6	2	98.796	577	253245	genus	3	0	INSUFFICIENT_METADATA									
+59	marine	Krokinobacter_sp_4H-3-7-5_genomic	4	6	6	2	98.414	110	983548	genus	6	0	INSUFFICIENT_METADATA									
+60	marine	Thalassolituus_oleivorans_MIL-1_genomic	3	3	3	0	28.674	300	187493	genus	6	0	INSUFFICIENT_METADATA									
+61	marine	Cellulophaga_baltica_18_genomic	3	3	3	0	66.999	983	76594	genus	19	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	19	1	4	0				
+62	marine	Thalassolituus_oleivorans_strain_K188_genomic	3	3	3	0	36.019	359	187493	genus	6	0	INSUFFICIENT_METADATA									
+63	marine	Synechococcus_sp_CC9311_genomic	3	3	3	0	92.116	996	64471	genus	102	0	INSUFFICIENT_ANI_REFS	ANIm_MUMmer	102	1	2	0				
+64	marine	Alteromonas_macleodii_str_Black_Sea_11_genomic	3	3	3	0	78.322	1105	28108	genus	83	0	COMPLETED	skani	83	1	23	15	90.92	91.6	90.27	data/03_references/panels/Alteromonas_macleodii_str_Black_Sea_11_genomic
+65	marine	Alteromonas_macleodii_str_Balearic_Sea_AD45_genomic	3	3	3	0	71.439	1103	28108	genus	83	0	STAGED									
+66	marine	Thalassolituus_oleivorans_R6-15_genomic	3	3	3	0	62.379	517	187493	genus	6	0	INSUFFICIENT_METADATA									
+67	marine	Prochlorococcus_marinus_str_MIT_9515_genomic	3	3	3	0	93.748	623	1219	species	34	0	STAGED									
+68	marine	Prochlorococcus_marinus_str_MIT_9301_genomic	3	3	3	0	89.732	706	1219	species	34	0	STAGED									
+69	marine	Formosa_haliotis_strain_LMG_28520_genomic	3	3	3	0	94.227	1292	1555194	genus	9	0	INSUFFICIENT_METADATA									
+70	marine	Marinomonas_mediterranea_MMB-1_genomic	3	11	11	8	97.783	111	119864	genus	33	0	STAGED									
+71	marine	Desulfobacula_toluolica_Tol2_genomic	3	10	10	7	94.645	137	28223	genus	1	0	INSUFFICIENT_METADATA									
+72	marine	Vibrio_scophthalmi_strain_VS-05_genomic	3	5	5	2	93.414	215	45658	genus	1365	0	STAGED									
+73	marine	Ilyobacter_polytropus_DSM_2926_genomic	3	4	4	1	97.648	247	167642	genus	9	0	INSUFFICIENT_METADATA									
+74	marine	Thermotoga_sp_RQ2_genomic	3	3	3	0	83.486	397	126740	genus	15	0	STAGED									
+75	marine	Rhodothermus_marinus_DSM_4252_genomic	3	3	3	0	98.129	670	29549	genus	6	0	INSUFFICIENT_METADATA									
+76	marine	Psychromonas_sp_CNPT3_genomic	3	3	3	0	91.345	1075	314282	genus	11	0	INSUFFICIENT_METADATA									
+77	marine	Erythrobacter_litoralis_HTCC2594_genomic	3	3	3	0	95.219	818	39960	genus	52	0	STAGED									
+78	marine	Candidatus_Atelocyanobacterium_thalassa_isolate_ALOHA_genomic	3	3	3	0	94.139	526	713887	genus	1	0	INSUFFICIENT_METADATA									
+79	marine	Hyphomonas_neptunium_ATCC_15444_genomic	2	4	4	2	99.607	166	81032	genus	14	0	INSUFFICIENT_METADATA									
+80	marine	Nanohaloarchaea_archaeon_SG9_genomic	2	2	2	0	88.757	461	1737403	no rank	2	0	INSUFFICIENT_METADATA									
+81	marine	Colwellia_psychrerythraea_34H_genomic	2	8	8	6	98.432	125	28229	genus	9	0	INSUFFICIENT_METADATA									
+82	marine	Vibrio_cholerae_strain_Env-390_genomic	2	6	6	4	93.037	166	666	species	535	0	STAGED									
+83	marine	Magnetospira_sp_QH-2_genomic	2	5	5	3	97.275	141	1288970	genus	1	0	INSUFFICIENT_METADATA									
+84	marine	Alteromonas_sp_RW2A1_genomic	2	5	5	3	95.132	231	226	genus	83	0	STAGED									
+85	marine	Planococcus_donghaensis_strain_DSM_22276_genomic	2	3	3	1	94.131	288	414778	genus	32	0	STAGED									
+86	marine	Thermoplasma_volcanium_GSS1_genomic	2	2	2	0	90.111	611	50339	genus	2	0	INSUFFICIENT_METADATA									
+87	marine	Synechococcus_sp_RCC307_genomic	2	2	2	0	98.752	378	316278	genus	102	0	STAGED									
+88	marine	Pyrococcus_furiosus_DSM_3638_genomic	2	2	2	0	82.795	808	2261	genus	12	0	INSUFFICIENT_METADATA									
+89	marine	Muricauda_lutaonensis_strain_CC-HSB-11_genomic	2	2	2	0	87.114	1353	516051	genus	28	0	STAGED									
+90	marine	Glaciecola_sp_4H-3-7_YE-5_genomic	2	2	2	0	88.451	2142	983545	genus	5	0	INSUFFICIENT_METADATA									
+91	plant_associated	323098.PRJNA13474	1	6	6	5	96.316	137	323098	genus	6	1	INSUFFICIENT_METADATA									
+92	marine	Methanosarcina_siciliae_T4_M_genomic	1	4	4	3	95.039	199	38027	genus	38	0	STAGED									
+93	marine	Magnetococcus_marinus_MC-1_genomic	1	3	3	2	92.127	311	1124597	genus	1	0	INSUFFICIENT_METADATA									
+94	marine	Chlorobium_phaeobacteroides_BS1_genomic	1	3	3	2	96.408	141	1096	genus	4	0	INSUFFICIENT_METADATA									
+95	marine	Thermovirga_lienii_DSM_17291_genomic	1	1	1	0	96.301	314	336261	genus	1	0	INSUFFICIENT_METADATA									
+96	marine	Thermococcus_sp_4557_genomic	1	1	1	0	96.195	569	1042877	genus	50	0	STAGED									
+97	marine	Spirochaeta_thermophila_DSM_6578_genomic	1	1	1	0	91.320	879	154	genus	2	0	INSUFFICIENT_METADATA									
+98	marine	Methanocaldococcus_vulcanius_M7_genomic	1	1	1	0	97.799	268	73913	genus	13	0	INSUFFICIENT_METADATA									
+99	marine	Aeropyrum_camini_SY1_JCM_12091_genomic	1	1	1	0	99.225	242	229980	genus	2	0	INSUFFICIENT_METADATA									
