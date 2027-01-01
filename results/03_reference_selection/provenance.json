@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:05:26.244956",
+  "generated_at": "2027-01-01T17:13:55.937304",
   "config": {
     "assembly_levels": [
       "Complete Genome",
@@ -14,7 +14,8 @@
     "ani_max": 99.0,
     "mummer_prefilter_ani": 85.0,
     "mummer_always_if_le": 40,
-    "target_cohort_size": 10
+    "target_cohort_size": 10,
+    "exhaustive_screening": true
   },
   "assembly_summary": {
     "path": "assembly_summary_genbank.txt",
@@ -33,6 +34,9 @@
   "counts": {
     "total_triplets": 99,
     "staged": 52,
-    "insufficient_metadata": 47
+    "insufficient_metadata": 47,
+    "insufficient_ani_refs": 40,
+    "completed": 12,
+    "not_processed": 0
   }
 }

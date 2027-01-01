@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software or benchmark dataset, please cite this repository and the archived data record."
 title: "RefScaff-Bench Experiment 04: CAMI2 MAG BGC Fragmentation and Scaffolding Recovery"
-version: "1.0.0"
-date-released: "2026-12-20"
+version: "1.1.0"
+date-released: "2027-01-01"
 license: "MIT"
 repository-code: "https://github.com/refscaff-bench/exp-04-mag-bgc-recovery"
 authors:
@@ -12,7 +12,7 @@ authors:
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25458376"
-    description: "Generated BGC baseline and reference-guided scaffolding outputs for Experiment 04 (v1.0.0)"
+    description: "Generated BGC baseline and reference-guided scaffolding outputs for Experiment 04 (v1.0.0 Zenodo data archive)"
 keywords:
   - bioinformatics
   - genome-assembly

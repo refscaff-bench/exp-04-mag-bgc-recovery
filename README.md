@@ -23,7 +23,7 @@ exp-04-mag-bgc-recovery/
 ├── results/
 │   ├── 01_triplet_selection/         # Screening tables for 2,279 CAMI2 genomes and 99 triplets
 │   ├── 02_bgc_baseline/              # Cohort, class, and per-organism baseline tables
-│   ├── 03_reference_selection/       # 99-organism GenBank/ANI funnel and top-10 cohort manifest
+│   ├── 03_reference_selection/       # 99-organism exhaustive GenBank/ANI funnel and cohort manifests
 │   └── 03_scaffolding/               # core-framework v1.0.0 tables, plots, provenance, and HTML report
 ├── scripts/
 │   ├── 01_data_prep/                 # Metadata screening and triplet FASTA extraction
@@ -39,7 +39,7 @@ exp-04-mag-bgc-recovery/
 | :--- | :--- | :--- |
 | Chapter 1: Triplet selection | 2,279 CAMI2 genomes (`977` Marine, `894` Plant-Associated, `408` Strain-Madness) screened with `GT < 5`, `GSA < 5`, `MEGAHIT >= 1kb > 100` | `99` verified triplets (`93` Marine, `6` Plant-Associated, `0` Strain-Madness); GSA/GT length ratio `0.9999-1.0000` |
 | Chapter 2: BGC baseline | `297` assemblies (`99 x 3`) evaluated with `antiSMASH v8.0.4`, `QUAST v5.3.0`, and GT-anchored `BGC-QUAST v1.1.0` | `683` GT BGCs; GSA retains `681/683` (`99.7%`) intact single-contig BGCs; MEGAHIT drops to `151/683` (`22.1%`, `77.8%` loss vs. GSA) despite `93.52%` median genome fraction (`6,496 bp` median NGA50); `702/850` (`82.6%`) raw MEGAHIT calls sit at contig edges |
-| Chapter 3: Reference screening | `99` triplets ranked by `LostF1 = GSA_F1 - MH_F1` and screened against `3,569,441` GenBank records (`335,995` Complete/Chromosome, `<= 10` contigs) for `15` guides in `[90.0, 99.0]%` GT ANI | `47` lack `15` genus candidates (`INSUFFICIENT_METADATA`), `28` fail the `[90, 99]%` ANI band (`INSUFFICIENT_ANI_REFS`), `10` complete 15-guide panels; Rank 3 (`448385.PRJNA28111`, `LostF1 = 18`, `15` guides at `94.73-96.45%` GT ANI) is the top eligible target |
+| Chapter 3: Reference screening | `99` triplets ranked by `LostF1 = GSA_F1 - MH_F1` and screened exhaustively against `3,569,441` GenBank records (`335,995` Complete/Chromosome, `<= 10` contigs) for `15` guides in `[90.0, 99.0]%` GT ANI | `47` (`47.5%`) `Discarded: GenBank availability (< 15 genus refs)` (`INSUFFICIENT_METADATA`), `40` (`40.4%`) `Discarded: ANI divergence (< 15 in [90, 99]% ANI)` (`INSUFFICIENT_ANI_REFS`), `12` (`12.1%`) `Eligible 15-guide panel ([90.0, 99.0]% GT ANI)` (`COMPLETED`), `0` unprocessed; Rank 3 (`448385.PRJNA28111`, `LostF1 = 18`, `15` guides at `94.73-96.45%` GT ANI) remains the top eligible target |
 | Chapter 3: Default scaffolding | `448385.PRJNA28111` (`CAMI2_PANEL_15`, `39` GT BGCs, `21` intact in MEGAHIT) run through `core-framework v1.0.0` (`MeDuSa`, `Multi-CSAR`, `Ragout v2.3` on CLI defaults) | Multi-CSAR and MeDuSa lift intact BGCs from `21` to `30/39` (`CCF = 0.500`), restoring `3/3` NRPS and `3/7` PKS; Multi-CSAR finishes in `7.6 min` (`3.15x` faster than MeDuSa, `20.5x` faster than Ragout) with highest `auNGA_norm` (`0.0472`, `7.4x` MEGAHIT); `0/40` edge-incomplete Multi-CSAR calls still hide `9/39` GT-anchored `Partial` BGCs; Ragout default `include_unplaced: false` drops genome fraction from `99.04%` to `96.80%`, inserts `10,451.7 N's/100 kbp`, and reaches `27/39` (`CCF = 0.333`) |
 
 ## Reproducing the workflow
@@ -78,6 +78,16 @@ Third-party tools are excluded from this repository. Rerunning from raw inputs r
 - `Python >= 3.11`, `Snakemake >= 9`, `NCBI datasets`, `skani v0.3.2`, and `MUMmer` (`nucmer`).
 - `antiSMASH v8.0.4`, `QUAST v5.3.0`, and `BGC-QUAST v1.1.0` (expected under `scripts/tools/bgc-quast/` when running `scripts/02_bgc_baseline/run_bgc_quast.sh`).
 - `refscaff-core-v1` (`core-framework v1.0.0`) container for Chapter 3 scaffolding and evaluation.
+
+## Release notes
+
+### `v1.1.0` (2027-01-01)
+
+Extends the archived Zenodo `v1.0.0` release (`10.5281/zenodo.25458376`) with exhaustive screening across all `99` CAMI2 triplets (`0` unprocessed):
+- Removed the 10-organism stopping cap (`exhaustive_screening: true` in `config/03_refs.yaml`) and evaluated the `14` remaining staged triplets (Ranks `65-96`, `LostF1 <= 3`), yielding `2` additional eligible 15-guide panels (`Alteromonas_macleodii_str_Balearic_Sea_AD45_genomic`, `Vibrio_cholerae_strain_Env-390_genomic`) and `12` ANI-divergence discards.
+- Preserved raw `final_outcome` codes and appended `status_label` as column 24 in `results/03_reference_selection/reference_panel_manifest.tsv`.
+- Added `results/03_reference_selection/selected_eligible_cohort.tsv` (`12` eligible panels) while leaving `selected_top10_cohort.tsv` untouched for `v1.0.0` compatibility.
+- Chapter 1, Chapter 2, and Chapter 3 scaffolding results on `448385.PRJNA28111` are unchanged from the immutable Zenodo `v1.0.0` archive.
 
 ## Citation
 

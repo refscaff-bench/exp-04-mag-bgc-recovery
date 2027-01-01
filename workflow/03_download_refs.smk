@@ -1,8 +1,15 @@
 import csv
+import datetime
 import json
 from pathlib import Path
 
 configfile: "config/03_refs.yaml"
+
+STATUS_LABELS = {
+    "INSUFFICIENT_METADATA": "Discarded: GenBank availability (< 15 genus refs)",
+    "INSUFFICIENT_ANI_REFS": "Discarded: ANI divergence (< 15 in [90, 99]% ANI)",
+    "COMPLETED": "Eligible 15-guide panel ([90.0, 99.0]% GT ANI)",
+}
 
 RESULTS_DIR = Path(config["outputs"]["results_dir"])
 STAGING_DIR = Path(config["outputs"]["staging_dir"])
@@ -26,13 +33,15 @@ else:
 
 MANIFEST_TSV = str(RESULTS_DIR / "reference_panel_manifest.tsv")
 TOP_COHORT_TSV = str(RESULTS_DIR / f"selected_top{TARGET_COHORT_SIZE}_cohort.tsv")
+ELIGIBLE_COHORT_TSV = str(RESULTS_DIR / "selected_eligible_cohort.tsv")
 
 
 rule all:
     input:
         expand(str(RESULTS_DIR / "status/{org}.json"), org=TARGET_ORGS),
         MANIFEST_TSV,
-        TOP_COHORT_TSV
+        TOP_COHORT_TSV,
+        ELIGIBLE_COHORT_TSV
 
 
 rule fetch_and_filter_ani:
@@ -77,6 +86,7 @@ rule build_manifest:
     output:
         manifest=MANIFEST_TSV,
         top_cohort=TOP_COHORT_TSV,
+        eligible_cohort=ELIGIBLE_COHORT_TSV,
     run:
         # Load all existing status JSONs (so partial/incremental runs stay merged cleanly)
         ani_map = {}
@@ -113,24 +123,56 @@ rule build_manifest:
                 "max_gt_ani": a.get("max_gt_ani", ""),
                 "median_draft_ani": a.get("median_draft_ani", ""),
                 "panel_dir": a.get("panel_dir", ""),
+                "status_label": STATUS_LABELS.get(outcome, outcome),
             })
 
+        all_fields = list(merged[0].keys())
+        base_fields = [k for k in all_fields if k != "status_label"]
+
         with open(output.manifest, "w", newline="") as fh:
-            w = csv.DictWriter(fh, fieldnames=list(merged[0].keys()), delimiter="\t")
+            w = csv.DictWriter(fh, fieldnames=all_fields, delimiter="\t")
             w.writeheader()
             w.writerows(merged)
 
         completed = [m for m in merged if m["final_outcome"] == "COMPLETED"]
-        top_n = completed[:TARGET_COHORT_SIZE]
-        with open(output.top_cohort, "w", newline="") as fh:
-            w = csv.DictWriter(fh, fieldnames=list(merged[0].keys()), delimiter="\t")
+        with open(output.eligible_cohort, "w", newline="") as fh:
+            w = csv.DictWriter(fh, fieldnames=all_fields, delimiter="\t")
             w.writeheader()
-            w.writerows(top_n)
+            w.writerows(completed)
+
+        top_n = completed[:TARGET_COHORT_SIZE]
+        top_path = Path(output.top_cohort)
+        if not top_path.is_file():
+            with top_path.open("w", newline="") as fh:
+                w = csv.DictWriter(fh, fieldnames=base_fields, delimiter="\t", extrasaction="ignore")
+                w.writeheader()
+                w.writerows(top_n)
+
+        prov_path = RESULTS_DIR / "provenance.json"
+        prov = json.loads(prov_path.read_text()) if prov_path.is_file() else {}
+        prov["generated_at"] = datetime.datetime.now().isoformat()
+        prov["config"] = config["filtering"]
+        prov["counts"] = {
+            "total_triplets": len(merged),
+            "staged": sum(r["stage_status"] == "STAGED" for r in all_rows),
+            "insufficient_metadata": sum(m["final_outcome"] == "INSUFFICIENT_METADATA" for m in merged),
+            "insufficient_ani_refs": sum(m["final_outcome"] == "INSUFFICIENT_ANI_REFS" for m in merged),
+            "completed": len(completed),
+            "not_processed": sum(m["final_outcome"] not in STATUS_LABELS for m in merged),
+        }
+        prov_path.write_text(json.dumps(prov, indent=2) + "\n")
 
         print(f"Manifest saved ({len(merged)} rows): {output.manifest}")
-        print(f"Completed panels: {len(completed)} | Top-{TARGET_COHORT_SIZE} cohort saved: {output.top_cohort}")
-        for m in top_n:
+        print(f"Eligible cohort saved ({len(completed)} rows): {output.eligible_cohort}")
+        print(f"Top-{TARGET_COHORT_SIZE} cohort retained: {output.top_cohort}")
+        print(
+            f"Counts: INSUFFICIENT_METADATA={prov['counts']['insufficient_metadata']} | "
+            f"INSUFFICIENT_ANI_REFS={prov['counts']['insufficient_ani_refs']} | "
+            f"COMPLETED={prov['counts']['completed']} | "
+            f"NOT_PROCESSED={prov['counts']['not_processed']}"
+        )
+        for m in completed:
             print(
-                f"  Rank {int(m['lostf1_rank']):2d} | {m['organism_id']:<46} | LostF1={m['lost_f1']:>2} | "
+                f"  Rank {int(m['lostf1_rank']):2d} | {m['organism_id']:<52} | LostF1={m['lost_f1']:>2} | "
                 f"MH_GF={float(m['mh_gf_pct']):>5.1f}% | ANI={m['min_gt_ani']}-{m['max_gt_ani']}% | refs={m['selected_ref_count']}"
             )

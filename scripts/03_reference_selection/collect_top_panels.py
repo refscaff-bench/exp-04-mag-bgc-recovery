@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Walk LostF1-ranked STAGED organisms via Snakemake until target_cohort_size panels complete."""
+"""Walk LostF1-ranked STAGED organisms via Snakemake (exhaustive by default)."""
 
 import argparse
 import csv
@@ -15,11 +15,18 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", default="config/03_refs.yaml")
     parser.add_argument("--cores", type=int, default=8)
+    parser.add_argument(
+        "--stop-at-target",
+        action="store_true",
+        default=False,
+        help="Stop once target_cohort_size panels complete (legacy capped mode).",
+    )
     args = parser.parse_args()
 
     cfg = yaml.safe_load(Path(args.config).read_text())
     results_dir = Path(cfg["outputs"]["results_dir"])
     target_n = int(cfg["filtering"]["target_cohort_size"])
+    exhaustive = bool(cfg["filtering"].get("exhaustive_screening", True)) and not args.stop_at_target
 
     rows = list(csv.DictReader((results_dir / "staging_summary.tsv").open(), delimiter="\t"))
     staged = [r for r in rows if r["stage_status"] == "STAGED"]
@@ -33,7 +40,8 @@ def main():
         cand = int(r["selected_candidates"])
         status_json = results_dir / "status" / f"{oid}.json"
 
-        print(f"\n>>> [Completed {len(completed)}/{target_n}] Evaluating Rank {rank}: {oid} ({cand} candidates)", flush=True)
+        label = f"{len(completed)} eligible / {len(evaluated)}/{len(staged)} staged"
+        print(f"\n>>> [{label}] Evaluating Rank {rank}: {oid} ({cand} candidates)", flush=True)
 
         if not status_json.is_file():
             cmd = [
@@ -53,7 +61,7 @@ def main():
         if d.get("ani_status") == "COMPLETED":
             completed.append(oid)
             print(
-                f"    PASS ({len(completed)}/{target_n}): {oid} | "
+                f"    PASS ({len(completed)} eligible): {oid} | "
                 f"ANI {d['min_gt_ani']}-{d['max_gt_ani']}% | refs={d['selected_ref_count']}",
                 flush=True,
             )
@@ -64,15 +72,16 @@ def main():
                 flush=True,
             )
 
-        if len(completed) >= target_n:
+        if not exhaustive and len(completed) >= target_n:
             break
 
-    # Finalize master manifest + selected_topN_cohort.tsv via Snakemake
+    # Finalize master manifest + selected_eligible_cohort.tsv (+ retain selected_topN_cohort.tsv) via Snakemake
     org_arg = ",".join(evaluated)
     cmd = [
         "snakemake", "-s", "workflow/03_download_refs.smk",
         "--cores", str(args.cores),
         "--resources", "ncbi_dl=1",
+        "--allowed-rules", "build_manifest",
         "--forcerun", "build_manifest",
         "--config", f"organisms={org_arg}",
     ]
@@ -80,7 +89,8 @@ def main():
     if rc != 0:
         sys.exit(rc)
 
-    print(f"\n=== DONE: {len(completed)}/{target_n} verified panels collected after evaluating {len(evaluated)} staged organisms ===")
+    mode = "exhaustive" if exhaustive else f"capped at {target_n}"
+    print(f"\n=== DONE ({mode}): {len(completed)} eligible panels collected after evaluating {len(evaluated)}/{len(staged)} staged organisms ===")
 
 
 if __name__ == "__main__":

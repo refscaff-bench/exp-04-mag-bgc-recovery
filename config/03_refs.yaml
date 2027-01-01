@@ -24,6 +24,7 @@ filtering:
   mummer_prefilter_ani: 85.0
   mummer_always_if_le: 40
   target_cohort_size: 10
+  exhaustive_screening: true
 
 outputs:
   results_dir: "results/03_reference_selection"
